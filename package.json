@@ -112,7 +112,7 @@
 		"test": "vscode-test"
 	},
 	"devDependencies": {
-		"@types/jsdom": "^21.1.7",
+		"@types/jsdom": "^30.0.0",
 		"@types/mocha": "^10.0.9",
 		"@types/node": "20.x",
 		"@types/vscode": "^1.95.0",
@@ -133,6 +133,6 @@
 		"@microsoft/tiktokenizer": "^1.0.8",
 		"@vscode/prompt-tsx": "^0.3.0-alpha.19",
 		"@vscode/prompt-tsx-elements": "^0.1.0",
-		"jsdom": "^25.0.1"
+		"jsdom": "^31.3.0"
 	}
 }
